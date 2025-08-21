@@ -1,0 +1,69 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+.red{
+    background-color: red;
+    animation: blinkedRed 9s infinite;
+}
+.green{
+    background-color: green;
+    animation: blinkedGreen 9s infinite;
+    animation-delay: 6s;
+}
+.yellow{
+        background-color: yellow;
+        animation: blinkedYellow 9s infinite;
+        animation-delay: 3s;
+}
+body{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+    background-color: #f0f0f0;
+}
+.traffic{
+    width: 100px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+.light{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 10px;
+    background-color: black;
+    transition: background-color ;
+}
+@keyframes blinkedRed {
+    0%, 49%{
+        background-color: red;
+    }
+    50%, 100%{
+        background-color: black;
+    }
+    }
+@keyframes blinkedYellow {
+    0%, 49%  {
+        background-color: yellow;
+    }
+    50%, 100%{
+        background-color: black;
+    }
+    }
+@keyframes blinkedGreen{
+    0%, 49%{
+        background-color: green;
+    }
+    50%, 100%{
+        background-color: black;
+    }
+}
